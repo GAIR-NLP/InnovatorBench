@@ -1,6 +1,8 @@
 # InnovatorBench: Evaluating Agents' Ability to Conduct Innovative LLM Research
 
 <div align="center">
+
+SII, SJTU, GAIR
   
   <!-- arXiv 论文 -->
   <a href="https://arxiv.org/abs/2510.27598">
